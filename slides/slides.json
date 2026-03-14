@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Distributed Computing Challenge",
+    "bullets": [
+      "Single-node processing cannot scale",
+      "Memory limits restrict large datasets",
+      "Need parallel processing"
+    ]
+  },
+  {
+    "title": "PySpark Architecture",
+    "bullets": [
+      "Driver program coordinates execution",
+      "Executors run tasks across cluster",
+      "Cluster manager allocates resources"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "sections": [
+    {
+      "title": "Pipeline Setup",
+      "code": "# ML pipeline code here"
+    },
+    {
+      "title": "Data Preprocessing",
+      "code": "# preprocessing code here"
+    }
+  ]
+}

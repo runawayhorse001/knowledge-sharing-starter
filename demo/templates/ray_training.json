@@ -1,0 +1,12 @@
+{
+  "sections": [
+    {
+      "title": "Setup Ray",
+      "code": "import ray\nray.init()"
+    },
+    {
+      "title": "Define Training",
+      "code": "def train():\n    pass"
+    }
+  ]
+}

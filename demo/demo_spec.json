@@ -1,0 +1,12 @@
+{
+  "sections": [
+    {
+      "title": "Setup Spark Session",
+      "code": "from pyspark.sql import SparkSession\nspark = SparkSession.builder.appName('demo').getOrCreate()"
+    },
+    {
+      "title": "Generate Sample Data",
+      "code": "data = spark.range(1000000)\ndata.show()"
+    }
+  ]
+}
